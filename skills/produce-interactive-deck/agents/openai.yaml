@@ -1,0 +1,4 @@
+interface:
+  display_name: "互动演示制作与复审"
+  short_description: "从规划与原演示出发，分批制作、实走主支线、记录决策并核验最终交付"
+  default_prompt: "请使用 $produce-interactive-deck，先核对规划、观看路线和变更范围，再推进制作与交付。"
