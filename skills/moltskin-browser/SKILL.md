@@ -38,10 +38,10 @@ Use this for a read-only comparison of two roles or locales in an application th
 
 1. Confirm the target URL, two existing test profile names, and the specific part of the UI to compare. The desktop app needs to be running. Use the [upstream CLI guide](https://github.com/yushui2022/Moltskin-Browser/blob/main/skills/moltskin-browser/SKILL.md) for installation.
 2. Check the connection with `moltskin-browser status`. Use only the profiles the user named. Leave any login or verification to the user.
-3. For each role, open the requested page in its profile and read the visible controls. Use the same page and viewport for both checks. For an already opened page, select its tab without reloading it. This example uses placeholders.
+3. For each role, open the requested page in its profile and read the visible controls. Use the same page and viewport for both checks. For an already opened page, select its tab without reloading it. Check the exact profile name in the desktop app before running the example. An unknown name may create a new profile. If `moltskin-browser run --help` lists `--no-create`, add that flag to stop on a misspelling. The PyPI 1.0.4 CLI uses the command shown below.
 
    ```sh
-   moltskin-browser run --profile "PROFILE_NAME" --no-create <<'PY'
+   moltskin-browser run --profile "PROFILE_NAME" <<'PY'
    open_or_reuse_tab("https://your-test-site.example/settings")
    log(snapshot_text(max_elements=60, include_text=False))
    PY
