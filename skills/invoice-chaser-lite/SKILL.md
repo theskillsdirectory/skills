@@ -4,6 +4,7 @@ description: Writes polite, escalating invoice reminder messages for small busin
 version: 1.0.0
 license: apache-2.0
 author: xudamownag
+last_updated: 2026-12-30
 ---
 
 # Invoice Chaser Lite
